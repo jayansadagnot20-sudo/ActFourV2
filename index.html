@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Activity4</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3e8ff; /* light purple background */
+            margin: 0;
+            padding: 0;
+        }
+
+        h2 {
+            text-align: center;
+            color: white;
+            background-color: #6a0dad; /* deep purple */
+            padding: 15px;
+            margin: 0;
+        }
+
+        form {
+            width: 50%;
+            margin: 30px auto;
+        }
+
+        table {
+            width: 100%;
+            background-color: white;
+            border-collapse: collapse;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        td {
+            padding: 12px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f5ff; /* very light purple */
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 95%;
+            padding: 6px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 5px;
+        }
+
+        button {
+            background-color: #6a0dad;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background-color: #4b0082; /* darker purple */
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>Information Form</h2>
+
+    <form method="post">
+        <table>
+
+            <tr>
+                <td>First Name:</td>
+                <td><input type="text" name="firstname" required></td>
+            </tr>
+
+            <tr>
+                <td>Last Name:</td>
+                <td><input type="text" name="lastname" required></td>
+            </tr>
+
+            <tr>
+                <td>Age:</td>
+                <td><input type="number" name="age" required></td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="male"> Male
+                    <input type="radio" name="gender" value="female"> Female
+                    <input type="radio" name="gender" value="other"> Other
+                </td>
+            </tr>
+
+            <tr>
+                <td>Hobbies:</td>
+                <td>
+                    <input type="checkbox" name="hobby[]" value="reading"> Reading<br>
+                    <input type="checkbox" name="hobby[]" value="watching movies"> Watching Movies<br>
+                    <input type="checkbox" name="hobby[]" value="gaming"> Gaming<br>
+                    <input type="checkbox" name="hobby[]" value="cooking"> Cooking<br>
+                    <input type="checkbox" name="hobby[]" value="eating"> Eating
+                </td>
+            </tr>
+
+            <tr>
+                <td>Year Level:</td>
+                <td>
+                    <select name="year_level">
+                        <option value="1st-year">1st Year</option>
+                        <option value="2nd-year">2nd Year</option>
+                        <option value="3rd-year">3rd Year</option>
+                        <option value="4th-year">4th Year</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Clear</button>
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>
